@@ -32,6 +32,9 @@ No account. No database. No backend. Your draft never leaves your browser.
 
 ## Quickstart
 
+> [!TIP]
+> **Just want to look around?** A hosted build runs at **[folio-two-beige.vercel.app](https://folio-two-beige.vercel.app)** — no install, no account. Come back below when you want your own copy.
+
 ![Animated terminal typing the four commands needed to run Folio locally, with a side panel explaining each step.](assets/install.svg)
 
 ### Four commands. That is the whole install.

@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">Folio — portfolios in a single file</title>
+  <desc id="desc">An animated banner for Folio, an open-source portfolio generator. The headline reads “Portfolios, in a single file.”, a ticker cycles through the kinds of people Folio is built for, and four template cards float gently in the corner.</desc>
+
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#111111" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="16%" cy="4%" r="62%">
+      <stop offset="0" stop-color="#ff5a2c" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ff5a2c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="96%" cy="100%" r="55%">
+      <stop offset="0" stop-color="#6ea8ff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#6ea8ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1b1612" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="tintInk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a3e635" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#f4f4f5" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="tintPaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5a2c" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#111111" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="tintLilac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#1d1533" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="tintBlush" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e11d48" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#2a1517" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="tickerClip">
+      <rect x="56" y="354" width="560" height="58"/>
+    </clipPath>
+    <clipPath id="corner">
+      <rect x="0" y="0" width="1200" height="560" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#corner)">
+    <rect width="1200" height="560" fill="#fbfaf8"/>
+    <rect width="1200" height="560" fill="url(#grid)"/>
+    <rect width="1200" height="560" fill="url(#glow)"/>
+    <rect width="1200" height="560" fill="url(#glow2)"/>
+
+    <!-- header -->
+    <g transform="translate(64,44)">
+      <rect width="36" height="36" rx="10" fill="#111111"/>
+      <path d="M11.5 27.5V8.5h14v4.6h-8.4v3.4h6.7v4.6h-6.7v6.4z" fill="#ffffff"/>
+      <circle cx="26.4" cy="24.6" r="3.8" fill="#ff5a2c">
+        <animate attributeName="r" values="3.6;4.6;3.6" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text x="112" y="70" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#111111">Folio</text>
+    <text x="206" y="69" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.8" fill="#9a948c">OPEN-SOURCE PORTFOLIO GENERATOR</text>
+
+    <g>
+      <rect x="952" y="45" width="184" height="34" rx="17" fill="#ffffff" stroke="#111111" stroke-opacity="0.10"/>
+      <circle cx="972" cy="62" r="4" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="986" y="66" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1" fill="#111111" fill-opacity="0.62">NO SIGN-UP · ONE FILE</text>
+    </g>
+
+    <!-- eyebrow -->
+    <path d="M64.6 124.6l2.2 5.2 5.2 2.2-5.2 2.2-2.2 5.2-2.2-5.2-5.2-2.2 5.2-2.2z" fill="#ff5a2c">
+      <animateTransform attributeName="transform" type="rotate" values="0 64.6 131.2;45 64.6 131.2;90 64.6 131.2" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <text x="82" y="136" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2.4" fill="#8a857e">BUILD YOUR PERSONAL BRAND</text>
+
+    <!-- headline -->
+    <text x="62" y="214" font-family="Georgia, 'Times New Roman', serif" font-size="80" letter-spacing="-2.6" fill="#111111">Portfolios,</text>
+    <text x="62" y="298" font-family="Georgia, 'Times New Roman', serif" font-size="80" letter-spacing="-2.6" fill="#111111">in a <tspan font-style="italic" fill="#ff5a2c">single</tspan> file.</text>
+
+    <text x="64" y="338" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2.2" fill="#111111" fill-opacity="0.45">PICK A TEMPLATE · MAKE IT YOURS · EXPORT · HOST ANYWHERE</text>
+
+    <!-- rotating persona ticker -->
+    <text x="64" y="390" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2" fill="#9a948c">MADE FOR</text>
+    <g clip-path="url(#tickerClip)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -50;0 -100;0 -150;0 -200;0 -250;0 -300;0 -350;0 -350" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="16s" calcMode="discrete" repeatCount="indefinite"/>
+        <text x="182" y="390" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="#111111">developers</text>
+        <text x="182" y="440" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="#111111">designers</text>
+        <text x="182" y="490" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="#111111">students</text>
+        <text x="182" y="540" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="#111111">photographers</text>
+        <text x="182" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="#111111">freelancers</text>
+        <text x="182" y="640" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="#111111">artists</text>
+        <text x="182" y="690" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="#111111">studios</text>
+        <text x="182" y="740" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="#111111">humans</text>
+      </g>
+    </g>
+
+    <!-- stats -->
+    <text x="64" y="448" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.5" fill="#111111" fill-opacity="0.55">104 TEMPLATES · 16 SECTIONS · 30 PALETTES · 21 FONTS</text>
+
+    <!-- cta -->
+    <g>
+      <rect x="64" y="474" width="348" height="48" rx="24" fill="#111111"/>
+      <text x="88" y="504" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4" fill="#ffffff">$ git clone NamithRN/Folio</text>
+      <path d="M382 498h8m-3-3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#ff5a2c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </path>
+      <text x="428" y="504" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#9a948c">60-SECOND SETUP ↓</text>
+    </g>
+
+    <!-- floating template cards -->
+    <g transform="translate(792,140) rotate(-7)">
+      <g filter="url(#cardShadow)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" keyTimes="0;0.5;1" dur="7.4s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        <rect width="158" height="186" rx="11" fill="#0e0e10"/>
+        <rect x="12" y="13" width="10" height="4" rx="2" fill="#f4f4f5"/>
+        <rect x="108" y="13" width="9" height="4" rx="2" fill="#f4f4f5" opacity="0.55"/>
+        <rect x="123" y="13" width="9" height="4" rx="2" fill="#f4f4f5" opacity="0.55"/>
+        <rect x="138" y="13" width="8" height="4" rx="2" fill="#f4f4f5" opacity="0.3"/>
+        <rect x="12" y="34" width="88" height="10" rx="2" fill="#f4f4f5"/>
+        <rect x="12" y="50" width="61" height="10" rx="2" fill="#f4f4f5"/>
+        <rect x="12" y="68" width="72" height="3" rx="1.5" fill="#f4f4f5" opacity="0.32"/>
+        <rect x="12" y="79" width="38" height="11" rx="5.5" fill="#a3e635"/>
+        <rect x="12" y="100" width="134" height="54" rx="6" fill="url(#tintInk)" stroke="#f4f4f5" stroke-opacity="0.08"/>
+        <circle cx="120" cy="114" r="15" fill="#0e0e10" opacity="0.35"/>
+        <path d="M113 121v-13h11v3.6h-6.6v2.6h5v3.6h-5v3.2z" fill="#a3e635" opacity="0.9"/>
+        <rect x="12" y="162" width="38" height="12" rx="3" fill="none" stroke="#f4f4f5" stroke-opacity="0.18"/>
+        <rect x="56" y="162" width="38" height="12" rx="3" fill="none" stroke="#f4f4f5" stroke-opacity="0.18"/>
+        <rect x="100" y="162" width="38" height="12" rx="3" fill="none" stroke="#f4f4f5" stroke-opacity="0.18"/>
+      </g>
+    </g>
+
+    <g transform="translate(978,158) rotate(6)">
+      <g filter="url(#cardShadow)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" dur="8.6s" begin="-2.2s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        <rect width="158" height="186" rx="11" fill="#fbfaf8" stroke="#111111" stroke-opacity="0.10"/>
+        <rect x="12" y="13" width="10" height="4" rx="2" fill="#111111"/>
+        <rect x="108" y="13" width="9" height="4" rx="2" fill="#111111" opacity="0.55"/>
+        <rect x="123" y="13" width="9" height="4" rx="2" fill="#111111" opacity="0.55"/>
+        <rect x="138" y="13" width="8" height="4" rx="2" fill="#111111" opacity="0.3"/>
+        <circle cx="79" cy="47" r="13" fill="url(#tintPaper)" stroke="#111111" stroke-opacity="0.12"/>
+        <rect x="35" y="68" width="88" height="9" rx="2" fill="#111111"/>
+        <rect x="49" y="82" width="60" height="3" rx="1.5" fill="#111111" opacity="0.35"/>
+        <rect x="62" y="93" width="36" height="11" rx="5.5" fill="#ff5a2c"/>
+        <rect x="12" y="114" width="134" height="44" rx="6" fill="url(#tintPaper)"/>
+        <rect x="12" y="167" width="42" height="3" rx="1.5" fill="#111111" opacity="0.2"/>
+        <rect x="60" y="167" width="42" height="3" rx="1.5" fill="#111111" opacity="0.2"/>
+        <rect x="108" y="167" width="38" height="3" rx="1.5" fill="#111111" opacity="0.2"/>
+      </g>
+    </g>
+
+    <g transform="translate(800,346) rotate(5)">
+      <g filter="url(#cardShadow)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" keyTimes="0;0.5;1" dur="8s" begin="-4.1s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        <rect width="158" height="186" rx="11" fill="#f6f3fd" stroke="#111111" stroke-opacity="0.08"/>
+        <rect x="12" y="13" width="10" height="4" rx="2" fill="#1d1533"/>
+        <rect x="108" y="13" width="9" height="4" rx="2" fill="#1d1533" opacity="0.55"/>
+        <rect x="123" y="13" width="9" height="4" rx="2" fill="#1d1533" opacity="0.55"/>
+        <rect x="138" y="13" width="8" height="4" rx="2" fill="#1d1533" opacity="0.3"/>
+        <rect x="12" y="34" width="98" height="13" rx="2" fill="#1d1533"/>
+        <rect x="12" y="52" width="66" height="13" rx="2" fill="#1d1533"/>
+        <rect x="12" y="74" width="58" height="3" rx="1.5" fill="#1d1533" opacity="0.3"/>
+        <rect x="12" y="86" width="134" height="52" rx="6" fill="url(#tintLilac)"/>
+        <path d="M120 122l-9-16h18z" fill="#f6f3fd" opacity="0.6"/>
+        <rect x="12" y="148" width="38" height="26" rx="4" fill="none" stroke="#1d1533" stroke-opacity="0.16"/>
+        <rect x="56" y="148" width="38" height="26" rx="4" fill="none" stroke="#1d1533" stroke-opacity="0.16"/>
+        <rect x="100" y="148" width="38" height="26" rx="4" fill="none" stroke="#1d1533" stroke-opacity="0.16"/>
+      </g>
+    </g>
+
+    <g transform="translate(984,330) rotate(-5)">
+      <g filter="url(#cardShadow)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" keyTimes="0;0.5;1" dur="7.8s" begin="-5.6s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        <rect width="158" height="186" rx="11" fill="#fdf3f2" stroke="#111111" stroke-opacity="0.08"/>
+        <rect x="12" y="13" width="10" height="4" rx="2" fill="#2a1517"/>
+        <rect x="108" y="13" width="9" height="4" rx="2" fill="#2a1517" opacity="0.55"/>
+        <rect x="123" y="13" width="9" height="4" rx="2" fill="#2a1517" opacity="0.55"/>
+        <rect x="138" y="13" width="8" height="4" rx="2" fill="#2a1517" opacity="0.3"/>
+        <rect x="12" y="32" width="80" height="44" rx="5" fill="url(#tintBlush)"/>
+        <rect x="100" y="32" width="46" height="44" rx="5" fill="#2a1517" opacity="0.08"/>
+        <rect x="12" y="84" width="92" height="8" rx="2" fill="#2a1517"/>
+        <rect x="12" y="98" width="70" height="3" rx="1.5" fill="#2a1517" opacity="0.3"/>
+        <rect x="12" y="109" width="34" height="10" rx="5" fill="#e11d48"/>
+        <rect x="12" y="130" width="134" height="1" fill="#2a1517" opacity="0.12"/>
+        <rect x="12" y="142" width="54" height="4" rx="2" fill="#2a1517" opacity="0.7"/>
+        <rect x="12" y="154" width="36" height="3" rx="1.5" fill="#2a1517" opacity="0.25"/>
+        <rect x="12" y="166" width="54" height="4" rx="2" fill="#2a1517" opacity="0.7"/>
+        <rect x="12" y="178" width="36" height="3" rx="1.5" fill="#2a1517" opacity="0.25"/>
+        <circle cx="133" cy="160" r="16" fill="none" stroke="#e11d48" stroke-opacity="0.35"/>
+        <path d="M133 153v14m-7-7h14" stroke="#e11d48" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
